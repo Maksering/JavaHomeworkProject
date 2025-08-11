@@ -1,1 +1,1 @@
-All homework java projects from java learning
+All homework java projects for java learning
